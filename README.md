@@ -1,4 +1,12 @@
 # Power Apps Custom Pages JS Library - PowerThomas
+
+> [!NOTE]
+> **This library will be deprecated.** Your current buttons keep working, but there will be no new features.
+>
+> `OpenPage` has a successor in the [Model-Driven Toolkit](https://github.com/PowerThomas/model-driven-toolkit): **Command Actions**. You import it as a solution, so you no longer copy and rename a script. Two parameters are enough instead of 14, and mistakes show a clear error.
+>
+> It is a preview now. See the [guide](https://github.com/PowerThomas/model-driven-toolkit/blob/main/docs/command-actions.md) and [how to move your buttons](https://github.com/PowerThomas/model-driven-toolkit/blob/main/docs/command-actions.md#move-from-powerappscustompageslib).
+
 JS library of useful functions to use within Power Apps Model-driven Apps and Custom Pages. Currently one function is documented below. More to come.
 
 ## Install & import
